@@ -1,4 +1,5 @@
 纯vibe-coding 折腾了2周，知识图谱消歧义(村长 雷伊)+seer-api +pi-agent简单包装的探索。
+演示：https://www.bilibili.com/video/BV1U611zrEke/?vd_source=2982f075ad39a66c7a6b1feac004488c
 
 理论落地可以按要求收集攻略的形式进行   实际地狱模式待测试
 
